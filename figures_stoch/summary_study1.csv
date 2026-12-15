@@ -1,0 +1,10 @@
+domain,label,runs,final_success [95% CI],auc [95% CI],learned,median_steps_to_learn,median_first_goal,median_gap_learners
+FrozenLake8x8 slippery,Dyna-Q A-last n=20,20,"0.20 [0.17, 0.23]","0.18 [0.16, 0.20]",0/20,never,17307,n/a
+FrozenLake8x8 slippery,Dyna-Q B-counts n=20,20,"0.52 [0.51, 0.54]","0.50 [0.49, 0.50]",20/20,35000,11120,21558
+FrozenLake8x8 slippery,Q-learning,20,"0.55 [0.53, 0.57]","0.43 [0.41, 0.44]",20/20,160000,10273,131319
+S11N5 noise0.2,Dyna-Q A-last n=20,30,"0.53 [0.42, 0.64]","0.53 [0.50, 0.56]",29/30,24000,1690,21769
+S11N5 noise0.2,Dyna-Q B-counts n=20,30,"1.00 [1.00, 1.00]","0.98 [0.98, 0.99]",30/30,3000,2490,1877
+S11N5 noise0.2,Q-learning,30,"1.00 [1.00, 1.00]","0.86 [0.82, 0.89]",30/30,19500,2877,15940
+S9N1 noise0.2,Dyna-Q A-last n=20,30,"0.45 [0.33, 0.58]","0.48 [0.44, 0.52]",29/30,26000,896,21929
+S9N1 noise0.2,Dyna-Q B-counts n=20,30,"1.00 [1.00, 1.00]","0.99 [0.99, 1.00]",30/30,2000,950,1202
+S9N1 noise0.2,Q-learning,30,"1.00 [1.00, 1.00]","0.92 [0.90, 0.93]",30/30,10000,716,9851

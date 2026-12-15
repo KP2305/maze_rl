@@ -1,0 +1,19 @@
+exp,variant,gamma,runs,final_success,failing_at_end,median_steps_to_learn
+noisy,Q-learning (n=0),0.95,15,1.0,0/15,10000
+noisy,Q-learning (n=0),0.99,15,1.0,0/15,10000
+noisy,Dyna-Q A n=20,0.95,15,1.0,0/15,2000
+noisy,Dyna-Q A n=20,0.99,15,0.59,5/15,30000
+noisy,Dyna-Q B n=20,0.95,15,1.0,0/15,2000
+noisy,Dyna-Q B n=20,0.99,15,1.0,0/15,2000
+sweep,Q-learning (n=0),0.95,15,1.0,0/15,11000
+sweep,Q-learning (n=0),0.99,15,1.0,0/15,11000
+sweep,Dyna-Q B n=1,0.95,15,1.0,0/15,4000
+sweep,Dyna-Q B n=1,0.99,15,0.87,2/15,4000
+sweep,Dyna-Q B n=2,0.95,15,1.0,0/15,2000
+sweep,Dyna-Q B n=2,0.99,15,0.6,6/15,2000
+sweep,Dyna-Q B n=5,0.95,15,1.0,0/15,1000
+sweep,Dyna-Q B n=5,0.99,15,0.67,4/15,1000
+sweep,Dyna-Q B n=10,0.95,15,1.0,0/15,2000
+sweep,Dyna-Q B n=10,0.99,15,0.96,0/15,2000
+sweep,Dyna-Q B n=20,0.95,15,1.0,0/15,1000
+sweep,Dyna-Q B n=20,0.99,15,1.0,0/15,1000

@@ -1,0 +1,25 @@
+task,variant,gamma,runs,final_success,below_half
+Empty16x16,Dyna-Q A (last),0.95,10,"1.00 [1.00, 1.00]",0/10
+Empty16x16,Dyna-Q A (last),0.99,10,"0.86 [0.71, 1.00]",1/10
+Empty16x16,Dyna-Q B (diary),0.95,10,"1.00 [1.00, 1.00]",0/10
+Empty16x16,Dyna-Q B (diary),0.99,10,"1.00 [1.00, 1.00]",0/10
+Empty16x16,Q-learning,0.95,10,"1.00 [1.00, 1.00]",0/10
+Empty16x16,Q-learning,0.99,10,"1.00 [1.00, 1.00]",0/10
+FrozenLake8x8,Dyna-Q A (last),0.95,10,"0.18 [0.14, 0.22]",10/10
+FrozenLake8x8,Dyna-Q A (last),0.99,10,"0.18 [0.14, 0.22]",10/10
+FrozenLake8x8,Dyna-Q B (diary),0.95,10,"0.44 [0.41, 0.47]",8/10
+FrozenLake8x8,Dyna-Q B (diary),0.99,10,"0.54 [0.52, 0.55]",2/10
+FrozenLake8x8,Q-learning,0.95,10,"0.48 [0.44, 0.53]",7/10
+FrozenLake8x8,Q-learning,0.99,10,"0.54 [0.52, 0.56]",2/10
+LavaCrossingS9N1,Dyna-Q A (last),0.95,15,"0.94 [0.87, 0.98]",0/15
+LavaCrossingS9N1,Dyna-Q A (last),0.99,15,"0.43 [0.32, 0.54]",9/15
+LavaCrossingS9N1,Dyna-Q B (diary),0.95,15,"0.98 [0.97, 0.99]",0/15
+LavaCrossingS9N1,Dyna-Q B (diary),0.99,15,"0.98 [0.97, 0.99]",0/15
+LavaCrossingS9N1,Q-learning,0.95,15,"0.99 [0.98, 0.99]",0/15
+LavaCrossingS9N1,Q-learning,0.99,15,"0.99 [0.98, 0.99]",0/15
+SimpleCrossingS11N5,Dyna-Q A (last),0.95,15,"1.00 [1.00, 1.00]",0/15
+SimpleCrossingS11N5,Dyna-Q A (last),0.99,15,"0.43 [0.32, 0.56]",8/15
+SimpleCrossingS11N5,Dyna-Q B (diary),0.95,15,"1.00 [1.00, 1.00]",0/15
+SimpleCrossingS11N5,Dyna-Q B (diary),0.99,15,"1.00 [1.00, 1.00]",0/15
+SimpleCrossingS11N5,Q-learning,0.95,15,"1.00 [1.00, 1.00]",0/15
+SimpleCrossingS11N5,Q-learning,0.99,15,"1.00 [1.00, 1.00]",0/15

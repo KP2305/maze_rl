@@ -1,0 +1,13 @@
+task,n_planning,by_10k,by_25k,by_50k,by_100k
+FourRooms,0,0.3,0.33,0.37,0.37
+FourRooms,5,0.27,0.33,0.53,0.8
+FourRooms,20,0.4,0.57,0.73,0.8
+FrozenLake8x8,0,0.0,0.3,0.5,1.0
+FrozenLake8x8,5,0.5,0.7,0.9,1.0
+FrozenLake8x8,20,0.6,0.8,0.9,1.0
+SimpleCrossingS11N5,0,0.03,0.53,1.0,1.0
+SimpleCrossingS11N5,5,0.87,1.0,1.0,1.0
+SimpleCrossingS11N5,20,0.93,1.0,1.0,1.0
+SimpleCrossingS9N1,0,0.33,0.67,0.7,0.83
+SimpleCrossingS9N1,5,0.63,0.77,0.9,0.97
+SimpleCrossingS9N1,20,0.63,0.8,0.93,0.93

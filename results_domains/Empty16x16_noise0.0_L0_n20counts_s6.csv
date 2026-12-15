@@ -1,0 +1,21 @@
+task,layout_seed,n_planning,model_type,variant,model_window,noise,slippery,seed,alpha,gamma,epsilon,step,success_rate,success,path_len,first_goal_step,train_time
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,5000,1.0,True,29.0,2799,0.819906200049445
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,10000,1.0,True,29.0,2799,1.5545227000257
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,15000,1.0,True,29.0,2799,2.3271542000584304
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,20000,1.0,True,29.0,2799,3.0452389000565745
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,25000,1.0,True,29.0,2799,3.760167300060857
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,30000,1.0,True,29.0,2799,4.555481100047473
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,35000,1.0,True,29.0,2799,5.419973100011703
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,40000,1.0,True,29.0,2799,6.197138799994718
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,45000,1.0,True,27.0,2799,6.952714199956972
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,50000,1.0,True,27.0,2799,7.758604099974036
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,55000,1.0,True,27.0,2799,8.539424699964002
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,60000,1.0,True,27.0,2799,9.27633749996312
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,65000,1.0,True,27.0,2799,10.046493100002408
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,70000,1.0,True,27.0,2799,10.937600600009318
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,75000,1.0,True,27.0,2799,11.790991100016981
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,80000,1.0,True,27.0,2799,12.5674774000654
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,85000,1.0,True,27.0,2799,13.388904900057241
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,90000,1.0,True,27.0,2799,14.163580800057389
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,95000,1.0,True,27.0,2799,14.980163900065236
+Empty16x16,0,20,counts,Dyna-Q (counts),,0.0,False,6,0.1,0.99,0.1,100000,1.0,True,27.0,2799,15.776753500045743

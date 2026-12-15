@@ -1,0 +1,13 @@
+task,n_planning,learned_runs,median_steps_all_runs,median_steps_learners_only,median_time_learners_only_s,still_good_at_end
+FourRooms,0,12/30,>budget,4000.0,0.67,0.4
+FourRooms,5,26/30,49000,33000.0,6.26,0.87
+FourRooms,20,26/30,18000,14000.0,3.81,0.8
+FrozenLake8x8,0,10/10,50500,50500.0,0.8,1.0
+FrozenLake8x8,5,10/10,10500,10500.0,0.28,1.0
+FrozenLake8x8,20,10/10,10000,10000.0,0.91,1.0
+SimpleCrossingS11N5,0,30/30,23000,23000.0,3.67,1.0
+SimpleCrossingS11N5,5,30/30,6000,6000.0,0.97,1.0
+SimpleCrossingS11N5,20,30/30,4000,4000.0,1.08,1.0
+SimpleCrossingS9N1,0,25/30,13500,13000.0,1.35,0.83
+SimpleCrossingS9N1,5,29/30,3500,3000.0,0.34,0.97
+SimpleCrossingS9N1,20,28/30,3500,3000.0,0.35,0.87

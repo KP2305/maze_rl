@@ -1,0 +1,21 @@
+task,layout_seed,n_planning,model_type,variant,model_window,noise,slippery,seed,alpha,gamma,epsilon,step,success_rate,success,path_len,first_goal_step,train_time
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,5000,1.0,True,86.0,1327,0.7555624000378884
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,10000,1.0,True,45.6,1327,1.5104682000237517
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,15000,1.0,True,85.0,1327,2.1679013000102714
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,20000,1.0,True,56.4,1327,2.8350882999948226
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,25000,1.0,True,42.4,1327,3.550130799994804
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,30000,1.0,True,45.3,1327,4.210301899991464
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,35000,0.1,False,891.0,1327,4.87807310000062
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,40000,0.4,False,573.75,1327,5.548464299994521
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,45000,0.1,False,924.0,1327,6.207353700010572
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,50000,0.0,False,,1327,6.88321860000724
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,55000,0.0,False,,1327,7.5671001999871805
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,60000,0.6,False,744.8333333333334,1327,8.252177699992899
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,65000,0.0,False,,1327,8.983167400001548
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,70000,0.0,False,,1327,9.699572600016836
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,75000,0.0,False,,1327,10.410327100020368
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,80000,0.0,False,,1327,11.117751700046938
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,85000,0.0,False,,1327,11.827981700072996
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,90000,0.3,False,539.0,1327,12.496279300074093
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,95000,1.0,True,228.2,1327,13.218183600052726
+Empty16x16,0,20,last,Dyna-Q (last),,0.2,False,5,0.1,0.99,0.1,100000,1.0,True,73.5,1327,13.928285200032406
